@@ -1,0 +1,11 @@
+{
+  "platforms": {
+    "aarch64-linux": {
+      "glibc": {
+        "hash": "sha512-Lfq6si0IH5TZtqv93SoG3Cr6y9ZPwTiJ0Sj2RMHNwXQttRA1HDiSWhLR9dosfJurXOiPk432JRfYIF5OJbdBpg==",
+        "url": "https://storage.googleapis.com/antigravity-public/antigravity-cli/1.6.3-6436761342181376/linux-arm/cli_linux_arm64.tar.gz"
+      }
+    }
+  },
+  "version": "1.6.3"
+}
